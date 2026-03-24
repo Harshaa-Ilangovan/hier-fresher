@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agilisium New Hire Onboarding</title>
+  <meta name="description" content="AI-powered 100-day new hire onboarding intelligence system by Agilisium — personalized learning, face recognition login, and growth analytics."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔷</text></svg>"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <!-- face-api.js CDN -->
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <!-- Monaco Editor -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.44.0/min/vs/loader.js"></script>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+  <div id="app">
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <div class="logo-mark">
+          <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+            <polygon points="30,4 56,18 56,42 30,56 4,42 4,18" fill="#1565C0" opacity="0.15"/>
+            <polygon points="30,10 50,21 50,39 30,50 10,39 10,21" fill="#1565C0" opacity="0.3"/>
+            <polygon points="30,18 44,26 44,34 30,42 16,34 16,26" fill="#1565C0"/>
+          </svg>
+        </div>
+        <h2 class="loading-title">Agilisium</h2>
+        <p class="loading-sub">New Hire Onboarding Intelligence</p>
+        <div class="loading-bar"><div class="loading-fill"></div></div>
+      </div>
+    </div>
+    <div id="page-root" style="display:none"></div>
+  </div>
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/router.js"></script>
+  <script src="/static/js/views/login.js"></script>
+  <script src="/static/js/views/fresher.js"></script>
+  <script src="/static/js/views/admin.js"></script>
+  <script src="/static/js/views/mentor.js"></script>
+  <script src="/static/js/views/components.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
